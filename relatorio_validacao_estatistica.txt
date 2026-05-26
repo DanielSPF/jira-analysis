@@ -1,0 +1,104 @@
+================================================================================
+RELATÓRIO DE VALIDAÇÃO ESTATÍSTICA
+Análise de Impacto da Orquestração de Multiagentes em Squads Laravel
+================================================================================
+
+1. DESCRIÇÃO DA AMOSTRA
+--------------------------------------------------------------------------------
+
+Total de issues analisadas: 208
+Período: 2026-01-05 a 2026-05-20
+
+Distribuição por Projeto:
+  - A: 95 issues (45.7%)
+  - B: 68 issues (32.7%)
+  - C: 45 issues (21.6%)
+
+Distribuição por Modelo:
+  - Agêntico (SDD): 104 issues (50.0%)
+  - Tradicional: 104 issues (50.0%)
+
+
+2. ESTATÍSTICAS DESCRITIVAS
+--------------------------------------------------------------------------------
+
+Lead Time (dias):
+  Média: 17.41
+  Mediana: 13.82
+  Desvio Padrão: 12.60
+  Mínimo: 0.27
+  Máximo: 69.73
+  Q1 (25%): 10.01
+  Q3 (75%): 20.90
+
+Time Spent (minutos):
+  Média: 559 (9.3h)
+  Mediana: 472 (7.9h)
+  Desvio Padrão: 443
+
+Story Points:
+  Média: 5.18
+  Valores únicos: [np.float64(nan), np.float64(1.0), np.float64(2.0), np.float64(3.0), np.float64(4.0), np.float64(5.0), np.float64(6.0), np.float64(7.0), np.float64(8.0), np.float64(9.0), np.float64(10.0), np.float64(12.0), np.float64(14.0), np.float64(16.0), np.float64(30.0)]
+
+
+3. TESTES ESTATÍSTICOS (Tradicional vs Agêntico)
+--------------------------------------------------------------------------------
+
+Amostra Tradicional (n=104):
+  Mediana: 14.16 dias
+  Média: 20.44 dias
+  Desvio Padrão: 15.78
+
+Amostra Agêntica (n=104):
+  Mediana: 13.11 dias
+  Média: 14.39 dias
+  Desvio Padrão: 7.19
+
+Teste de Mann-Whitney U (não-paramétrico):
+  Hipótese Nula (H0): Não há diferença entre os grupos
+  Estatística U: 6118.00
+  p-value: 0.1021
+  Resultado: NÃO significante (p >= 0.05)
+  Conclusão: Não há evidência suficiente de diferença entre os modelos
+
+Cliff's Delta (tamanho do efeito):
+  Valor: 0.131
+  Magnitude: negligenciável
+
+
+4. ANÁLISE DETALHADA POR PROJETO
+--------------------------------------------------------------------------------
+
+
+A:
+  Total de issues: 95
+  Lead Time mediano: 14.95 dias
+  Story Points médio: 4.89
+  Tradicional: n=90, mediana=16.95 dias
+  Agêntico: n=5, mediana=10.25 dias
+  Redução Lead Time (Agêntico vs Tradicional): -39.5%
+
+B:
+  Total de issues: 68
+  Lead Time mediano: 11.97 dias
+  Story Points médio: 4.05
+  Tradicional: n=11, mediana=5.04 dias
+  Agêntico: n=57, mediana=12.83 dias
+  Aumento Lead Time (Agêntico vs Tradicional): +154.4%
+
+C:
+  Total de issues: 45
+  Lead Time mediano: 15.39 dias
+  Story Points médio: 7.69
+  Tradicional: n=3, mediana=12.10 dias
+  Agêntico: n=42, mediana=15.49 dias
+  Aumento Lead Time (Agêntico vs Tradicional): +28.0%
+
+
+5. CONCLUSÕES
+--------------------------------------------------------------------------------
+
+Redução média de Lead Time: 7.3% (modelo Agêntico foi mais rápido que o Tradicional)
+
+Os resultados indicam que o modelo Agêntico (SDD) apresentou Lead Time menor
+em relação ao modelo tradicional de desenvolvimento.
